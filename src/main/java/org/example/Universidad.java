@@ -19,6 +19,7 @@ public class Universidad {
     public List<Grupos> getListagrupos() {
         return listagrupos;
     }
+    //
 
     public String getNombre() {
         return Nombre;
